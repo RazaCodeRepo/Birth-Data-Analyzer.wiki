@@ -11,4 +11,4 @@ The input data for this software comes in the form of extensive Excel sheets tha
 
 
 The following video shows a sample run of the program:
-[![Program Live Demo](https://github.com/RazaCodeRepo/Gene-Extraction-From-DNA/blob/master/dna_yt_img.jpeg)](https://youtu.be/YvkuCvkB0W0 "Analyzing Birth Data - Click to Watch!")
+[![Program Live Demo](https://github.com/RazaCodeRepo/Birth-Data-Analyzer/blob/master/upload_thumbnail.jpeg)](https://youtu.be/YvkuCvkB0W0 "Analyzing Birth Data - Click to Watch!")

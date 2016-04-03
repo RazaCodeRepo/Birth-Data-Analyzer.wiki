@@ -7,7 +7,7 @@ This birth analyzer software offers the following analysis:
 * Predicting the name of a child within an year
 
 
-The input data for this software comes in the form of extensive Excel sheets that contain annual listings of the kids born in a given year in the United States along with their gender and the names they were given.
+The input data for this software comes in the form of extensive Excel sheets containing annual listings of child births in a given year in the United States along with their gender and names.
 
 
 The following video shows a sample run of the program:
